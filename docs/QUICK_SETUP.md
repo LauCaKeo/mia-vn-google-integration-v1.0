@@ -103,7 +103,7 @@ The MIA.vn platform is **already configured and running** in production. This gu
 
 ```bash
 # Navigate to project directory
-cd /Users/phuccao/Downloads/mia-vn-google-integration-main
+cd /Users/phuccao/Downloads/mia-vn-google-integration
 
 # Verify dependencies (already installed - 1,691 packages)
 npm install

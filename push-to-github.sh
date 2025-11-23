@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # =============================================================================
-# Quick GitHub Push Script for MIA.vn Google Integration
+# Quick GitHub Push Script for mia-vn-google-integration-v1.0
 # =============================================================================
 
 set -euo pipefail
@@ -22,7 +22,7 @@ log_warn() {
 }
 
 # Banner
-echo -e "${BLUE}🚀 MIA.vn Google Integration - GitHub Push${NC}"
+echo -e "${BLUE}🚀 mia-vn-google-integration-v1.0 - GitHub Push${NC}"
 echo -e "${BLUE}===========================================${NC}"
 echo ""
 
@@ -38,7 +38,7 @@ git add .
 
 # Commit changes
 log_info "Committing changes..."
-git commit -m "🚀 Complete MIA.vn Google Integration Platform
+git commit -m "🚀 Complete mia-vn-google-integration-v1.0
 
 ✨ Features:
 - React 19.1.1 frontend with Redux state management
@@ -75,7 +75,7 @@ echo ""
 echo -e "${YELLOW}📝 GitHub Repository Setup${NC}"
 echo ""
 echo "Please provide your GitHub repository URL:"
-echo "Example: https://github.com/username/mia-vn-google-integration.git"
+echo "Example: https://github.com/username/mia-vn-google-integration-v1.0.git"
 echo ""
 read -p "Repository URL: " REPO_URL
 
